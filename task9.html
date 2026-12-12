@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Explorer</title>
+
+    <link rel="stylesheet" href="css9.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌍 Country<span>Explorer</span></div>
+        <p>Discover the world, one country at a time.</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h1>Explore Countries</h1>
+            <p class="subtitle">Search for any country to discover its information.</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="countryInput"
+                    placeholder="Enter country name..."
+                >
+                <button id="searchBtn">Search ↗</button>
+            </div>
+        </section>
+
+        <div id="message">
+            <div class="globe">🌎</div>
+            <h2>Ready to Explore?</h2>
+            <p>Enter a country name above to get started.</p>
+        </div>
+
+        <section id="countryCard" class="country-card hidden">
+
+            <div class="country-banner">
+                <img id="flag" src="" alt="Country Flag">
+                <div>
+                    <h2 id="countryName"></h2>
+                    <p id="officialName"></p>
+                </div>
+            </div>
+
+            <div class="details-grid">
+
+                <div class="detail-box">
+                    <span>🏛️</span>
+                    <p>Capital</p>
+                    <h3 id="capital"></h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>👥</span>
+                    <p>Population</p>
+                    <h3 id="population"></h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌎</span>
+                    <p>Region</p>
+                    <h3 id="region"></h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🧭</span>
+                    <p>Subregion</p>
+                    <h3 id="subregion"></h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💰</span>
+                    <p>Currency</p>
+                    <h3 id="currency"></h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🗣️</span>
+                    <p>Languages</p>
+                    <h3 id="languages"></h3>
+                </div>
+
+            </div>
+
+            <a id="mapLink" href="#" target="_blank" rel="noopener noreferrer">
+                View on Google Maps ↗
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+        <p>Country data powered by REST Countries API</p>
+    </footer>
+
+    <script src="js9.js"></script>
+</body>
+</html>
